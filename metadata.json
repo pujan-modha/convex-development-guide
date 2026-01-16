@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "organization": "Chef AI",
+  "date": "January 2026",
+  "abstract": "Comprehensive development guide for Convex, a reactive database with real-time updates. Contains guidelines for Convex functions, schemas, validators, scheduling, file storage, and Convex Components integration. Designed for AI agents writing, reviewing, or refactoring Convex applications.",
+  "references": ["https://docs.convex.dev", "https://convex.dev/components", "https://github.com/get-convex/convex"]
+}
